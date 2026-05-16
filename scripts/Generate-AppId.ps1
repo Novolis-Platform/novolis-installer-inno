@@ -1,0 +1,2 @@
+# Generate stable AppId
+

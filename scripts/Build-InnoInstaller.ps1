@@ -1,0 +1,2 @@
+# Build Inno installer
+
